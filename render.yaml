@@ -15,4 +15,4 @@ services:
       - key: TURSO_AUTH_TOKEN
         sync: false
       - key: PYTHON_VERSION
-        value: "3.14.3"
+        value: "3.14.10"
